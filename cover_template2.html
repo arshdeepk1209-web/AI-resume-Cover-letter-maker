@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cover Letter - Modern</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 40px;
+      background: #f4f6f8;
+      color: #333;
+    }
+    .header {
+      border-bottom: 3px solid #007acc;
+      margin-bottom: 25px;
+      padding-bottom: 10px;
+    }
+    h1 {
+      margin: 0;
+      color: #007acc;
+    }
+    .subheader {
+      font-size: 16px;
+      color: #555;
+    }
+    .content {
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .signature {
+      margin-top: 30px;
+      font-weight: bold;
+      color: #007acc;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>{{ name }}</h1>
+    <div class="subheader">Applying for: {{ job_role }} at {{ company }}</div>
+  </div>
+
+  <div class="content">
+    <p>Dear Hiring Team,</p>
+
+    <p>
+      I am excited to apply for the <strong>{{ job_role }}</strong> position at <strong>{{ company }}</strong>.
+      With my education in {{ education }} and proven skills in {{ skills }},
+      I bring a blend of technical expertise and creative problem‑solving.
+    </p>
+
+    <p>
+      I thrive in collaborative environments and am passionate about innovation and delivering measurable results.
+      I believe my background aligns strongly with the mission and values of {{ company }}.
+    </p>
+
+    <p>
+      Thank you for considering my application. I look forward to the opportunity to discuss how I can
+      contribute to your team’s success.
+    </p>
+
+    <p class="signature">Sincerely,<br>{{ name }}</p>
+  </div>
+</body>
+</html>

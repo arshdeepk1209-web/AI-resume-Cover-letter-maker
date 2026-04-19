@@ -1,2 +1,14 @@
-# AI-resume-Cover-letter-maker
-This Project is a Flask-based AI Resume &amp; Cover Letter Generator designed to help users quickly create professional job application documents with ease and style. The application provides a modern, dynamic front page featuring a hero section, animated carousel previews of different templates.
+# AI Resume & Cover Letter Generator
+
+A professional web application to generate resumes and cover letters.
+
+## Features
+- Resume Generator
+- Cover Letter Generator
+- Clean UI
+- Easy to use
+
+## Run
+pip install flask
+python app.py
+Open http://127.0.0.1:5000

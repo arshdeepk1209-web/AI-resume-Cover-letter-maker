@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Preview</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background:#f4f6f8; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color:#222; }
+    .container { padding:24px; max-width:1100px; margin:24px auto; }
+    .card { border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.08); overflow:auto; }
+    .preview-area { padding:20px; background:#fff; min-height:480px; }
+    .back-btn { margin-top:12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h3>Preview</h3>
+    <div class="card">
+      <div class="preview-area">
+        <!-- Server renders the selected template HTML into the variable content -->
+        {{ content | safe }}
+      </div>
+    </div>
+
+    <div class="back-btn">
+      <a href="{{ url_for('index') }}" class="btn btn-secondary mt-3">Back to Editor</a>
+    </div>
+  </div>
+</body>
+</html>
